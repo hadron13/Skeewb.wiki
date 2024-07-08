@@ -1,4 +1,4 @@
-This is a quick guide on modding [[Skeewb]]
+This is a quick guide on modding Skeewb
 
 ## Installing
 #### Prerequisites
@@ -16,7 +16,7 @@ gcc crane.c -o crane # clang works too!
 ```
 
 ## Creating a module
-After [[#Installing]]
+After installing
 ```bash
 ./crane example
 cd examplemod
