@@ -15,6 +15,8 @@ Each [[Module]] can communicate with other modules by the core config/resource s
 
 ## Linux (gcc/clang) / Windows (MinGW)
 ```bash
+git clone https://github.com/hadron13/Skeewb.git --recurse-submodules
+cd Skeewb
 gcc crane.c -o crane # clang works too 
 ./crane              # may be .exe in Windows
 ```
