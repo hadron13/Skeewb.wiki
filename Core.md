@@ -1,4 +1,4 @@
-The Core is the entry point of [[Skeewb]], and is responsible for loading all modules
+The Core is the entry point of Skeewb, and is responsible for loading all modules
 
 It is implemented in a single file at `src/skeewb.c`
 
@@ -95,7 +95,7 @@ Note: resources are loaded from module's directory, `test/cien.txt` may be in `m
 - `version_t module_get_version(string_t modid)` - get a module's version by modid
 - `interface_t *module_get_interface(string_t modid)` - get a module's interface with modid
 - `function_pointer_t *module_get_function(string_t modid, string_t name)` - get a module's function using the underlying OS functions
-- `void module_reload(string_t modid)` - reload a module native object and call `reload()` function
+- `void module_reload(string_t modid)` - reload a module's native object (MACRO to `event_trigger(str("module_reload"),...)`)
 ##### Example
 ```c
 version_t version = core->module_get_version(str("Gregtech"));
